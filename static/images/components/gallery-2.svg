@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 360" role="img" aria-label="Interior deportivo Nissan Note rojo">
+  <rect width="540" height="360" rx="24" fill="#0b1220" />
+  <path d="M80 250H460V300H80z" fill="#111827" />
+  <path d="M100 220H440V250H100z" fill="#1f2937" />
+  <path d="M120 200H420V220H120z" fill="#ef4444" />
+  <path d="M130 160H410V200H130z" fill="#111827" />
+  <circle cx="180" cy="180" r="18" fill="#f8fafc" />
+  <circle cx="240" cy="180" r="18" fill="#f8fafc" />
+  <circle cx="300" cy="180" r="18" fill="#f8fafc" />
+  <circle cx="360" cy="180" r="18" fill="#f8fafc" />
+  <path d="M180 130H360" stroke="#ef4444" stroke-width="18" stroke-linecap="round" />
+  <path d="M200 105C220 90 320 90 340 105" stroke="#ffffff" stroke-width="12" fill="none" stroke-linecap="round" />
+  <path d="M180 240H360" stroke="#ef4444" stroke-width="12" />
+</svg>

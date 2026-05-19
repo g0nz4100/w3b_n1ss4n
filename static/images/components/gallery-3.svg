@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 360" role="img" aria-label="Detalle frontal del Nissan Note rojo">
+  <rect width="540" height="360" rx="24" fill="#0b1220" />
+  <path d="M80 190C120 160 180 140 270 140C360 140 420 160 460 190V260H80V190Z" fill="#ef4444" />
+  <path d="M120 190C160 170 240 155 300 152C360 149 420 165 440 190" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round" />
+  <rect x="190" y="200" width="160" height="58" rx="28" fill="#111827" />
+  <path d="M220 218H320" stroke="#f9fafb" stroke-width="10" stroke-linecap="round" />
+  <circle cx="160" cy="264" r="26" fill="#111827" stroke="#f87171" stroke-width="10" />
+  <circle cx="380" cy="264" r="26" fill="#111827" stroke="#f87171" stroke-width="10" />
+</svg>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nissan Note Sport - Deportivo Rojo</title>
+    <link rel="stylesheet" href="static/css/global/main.css" />
+    <link rel="stylesheet" href="static/css/components/navbar.css" />
+    <link rel="stylesheet" href="static/css/pages/hero.css" />
+    <link rel="stylesheet" href="static/css/pages/layout.css" />
+    <link rel="stylesheet" href="static/css/components/footer.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#inicio">
+          <img src="static/icon/global/logo.svg" alt="Logo Nissan Note" class="brand-logo" />
+          <span>Nissan Note Sport</span>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+          <img src="static/icon/components/menu.svg" alt="Menu" />
+        </button>
+
+        <nav class="site-nav" id="siteNav">
+          <a href="#inicio">Inicio</a>
+          <a href="#servicios">Características</a>
+          <a href="#especificaciones">Especificaciones</a>
+          <a href="#galeria">Galería</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero" id="inicio">
+      <div class="container hero-content">
+        <div>
+          <p class="eyebrow">Nueva edición</p>
+          <h1>El Nissan Note Sport en rojo está listo para acelerar tu vida.</h1>
+          <p class="hero-copy">Potencia, diseño impactante y tecnología de alta gama en un auto deportivo con alma urbana.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contacto">Agendar prueba</a>
+            <a class="btn btn-secondary" href="#galeria">Ver galería</a>
+          </div>
+          <div class="hero-stats">
+            <article>
+              <strong>320 CV</strong>
+              <span>Motor turbo</span>
+            </article>
+            <article>
+              <strong>4.9s</strong>
+              <span>0-100 km/h</span>
+            </article>
+            <article>
+              <strong>Rojo Racing</strong>
+              <span>Edición limitada</span>
+            </article>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="static/images/background/hero.svg" alt="Nissan Note deportivo rojo" />
+        </div>
+      </div>
+    </section>
+
+    <main class="container site-main">
+      <section class="section-feature" id="servicios">
+        <div class="section-header">
+          <span class="section-label">Características</span>
+          <h2>Construido para quien exige potencia y estilo</h2>
+          <p>Presentamos una experiencia de manejo que combina tecnología deportiva con estética premium y máxima presencia en la calle.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Exterior audaz</h3>
+            <p>Carrocería roja con líneas agresivas, faros Full LED y llantas de aleación de 20" que marcan la diferencia.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Cabina de alto desempeño</h3>
+            <p>Interior en cuero negro y rojo, panel digital completo, asientos deportivos y conexión total a tu mundo.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Seguridad 360°</h3>
+            <p>Control de estabilidad, frenado autónomo y asistencias avanzadas para una conducción segura y precisa.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="specs" id="especificaciones">
+        <div class="specs-grid">
+          <div class="specs-summary">
+            <span class="section-label">Especificaciones</span>
+            <h2>Rendimiento que convence a primera vista</h2>
+            <p>El Nissan Note Sport trae un tren motriz potente y tecnología de primera clase orientada a una conducción dinámica.</p>
+          </div>
+          <div class="spec-list">
+            <div><strong>Motor</strong><span>2.0L Turbo 4 cilindros</span></div>
+            <div><strong>Potencia</strong><span>320 CV</span></div>
+            <div><strong>Par</strong><span>420 Nm</span></div>
+            <div><strong>Transmisión</strong><span>Automática de 8 velocidades</span></div>
+            <div><strong>0-100 km/h</strong><span>4.9 segundos</span></div>
+            <div><strong>Consumo</strong><span>13.5 km/l combinado</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery" id="galeria">
+        <div class="section-header">
+          <span class="section-label">Galería</span>
+          <h2>Imágenes del Nissan Note Sport</h2>
+          <p>Descubre la silueta, los detalles de diseño y el acabado rojo que hace de este auto una pieza única en su categoría.</p>
+        </div>
+        <div class="gallery-grid">
+          <img src="static/images/components/gallery-1.svg" alt="Vista lateral del auto" />
+          <img src="static/images/components/gallery-2.svg" alt="Interior del auto" />
+          <img src="static/images/components/gallery-3.svg" alt="Detalle frontal del auto" />
+        </div>
+      </section>
+
+      <section class="contact" id="contacto">
+        <div class="contact-card">
+          <span class="section-label">Reserva</span>
+          <h2>Obtén tu prueba de manejo hoy</h2>
+          <p>Deja tus datos y nuestro equipo te contactará para que vivas la experiencia del Nissan Note Sport en rojo.</p>
+          <form action="#" class="contact-form">
+            <label>
+              Nombre
+              <input type="text" placeholder="Tu nombre" />
+            </label>
+            <label>
+              Email
+              <input type="email" placeholder="correo@ejemplo.com" />
+            </label>
+            <label>
+              Teléfono
+              <input type="tel" placeholder="+52 1 55 1234 5678" />
+            </label>
+            <label>
+              Mensaje
+              <textarea placeholder="¿Qué quieres saber sobre el auto?"></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Solicitar prueba</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; 2026 Nissan Note Sport. Diseño deportivo y alta tecnología.</p>
+        <nav class="footer-nav">
+          <a href="#inicio">Inicio</a>
+          <a href="#servicios">Características</a>
+          <a href="#especificaciones">Especificaciones</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="static/cjs/components/navbar.js"></script>
+    <script src="static/js/pages/form.js"></script>
+  </body>
+</html>
