@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nissan Note Sport - Deportivo Rojo</title>
+    <title>Nissan Note NISMO — Edición Especial</title>
     <link rel="stylesheet" href="static/css/global/main.css" />
     <link rel="stylesheet" href="static/css/components/navbar.css" />
     <link rel="stylesheet" href="static/css/pages/hero.css" />
@@ -11,153 +11,369 @@
     <link rel="stylesheet" href="static/css/components/footer.css" />
   </head>
   <body>
+
+    <!-- NAVBAR -->
     <header class="site-header">
       <div class="container header-inner">
         <a class="brand" href="#inicio">
-          <img src="static/icon/global/logo.svg" alt="Logo Nissan Note" class="brand-logo" />
-          <span>Nissan Note Sport</span>
+          <svg class="brand-logo" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="22" cy="22" r="21" stroke="#e60012" stroke-width="2"/>
+            <text x="22" y="27" text-anchor="middle" fill="white" font-size="11" font-weight="900" font-family="Arial">N</text>
+          </svg>
+          <span>NISMO</span>
         </a>
-
         <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
-          <img src="static/icon/components/menu.svg" alt="Menu" />
+          <span></span><span></span><span></span>
         </button>
-
         <nav class="site-nav" id="siteNav">
           <a href="#inicio">Inicio</a>
-          <a href="#servicios">Características</a>
+          <a href="#caracteristicas">Características</a>
           <a href="#especificaciones">Especificaciones</a>
           <a href="#galeria">Galería</a>
-          <a href="#contacto">Contacto</a>
+          <a href="#precio">Precio</a>
+          <a href="#contacto" class="nav-cta">Contáctanos</a>
         </nav>
       </div>
     </header>
 
+    <!-- HERO -->
     <section class="hero" id="inicio">
+      <div class="hero-bg-text">NISMO</div>
       <div class="container hero-content">
-        <div>
-          <p class="eyebrow">Nueva edición</p>
-          <h1>El Nissan Note Sport en rojo está listo para acelerar tu vida.</h1>
-          <p class="hero-copy">Potencia, diseño impactante y tecnología de alta gama en un auto deportivo con alma urbana.</p>
+        <div class="hero-text">
+          <p class="eyebrow">&#9632; Edición Especial 2024</p>
+          <h1>Nissan Note<br /><span class="nismo-red">NISMO</span></h1>
+          <p class="hero-copy">Rendimiento de circuito. Diseño de competición. Tecnología que te pone al frente. El Note NISMO no es solo un auto — es una declaración.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#contacto">Agendar prueba</a>
-            <a class="btn btn-secondary" href="#galeria">Ver galería</a>
+            <a class="btn btn-primary" href="#contacto">Quiero este auto</a>
+            <a class="btn btn-ghost" href="#galeria">Ver galería</a>
           </div>
           <div class="hero-stats">
-            <article>
-              <strong>320 CV</strong>
-              <span>Motor turbo</span>
-            </article>
-            <article>
-              <strong>4.9s</strong>
-              <span>0-100 km/h</span>
-            </article>
-            <article>
-              <strong>Rojo Racing</strong>
+            <div class="stat">
+              <strong>1.6L</strong>
+              <span>Motor Turbo</span>
+            </div>
+            <div class="stat">
+              <strong>136 CV</strong>
+              <span>Potencia</span>
+            </div>
+            <div class="stat">
+              <strong>CVT</strong>
+              <span>Transmisión</span>
+            </div>
+            <div class="stat">
+              <strong>NISMO</strong>
               <span>Edición limitada</span>
-            </article>
+            </div>
           </div>
         </div>
-        <div class="hero-image">
-          <img src="static/images/background/hero.svg" alt="Nissan Note deportivo rojo" />
+        <div class="hero-visual">
+          <div class="hero-car-wrap">
+            <img src="static/images/background/hero.svg" alt="Nissan Note NISMO" class="hero-car" />
+            <div class="hero-glow"></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-hint">
+        <span>Desliza para explorar</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- CARACTERÍSTICAS -->
+    <section class="features" id="caracteristicas">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-label">&#9632; Por qué NISMO</span>
+          <h2>Diseñado para dominar</h2>
+          <p>Cada detalle del Note NISMO fue pensado para quienes no se conforman con lo ordinario.</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="#e60012" stroke-width="1.5"/><path d="M12 28 L20 12 L28 28" stroke="white" stroke-width="2" stroke-linejoin="round"/><line x1="14" y1="23" x2="26" y2="23" stroke="white" stroke-width="2"/></svg>
+            </div>
+            <h3>Aerodinámica NISMO</h3>
+            <p>Spoiler trasero, difusor frontal y faldones laterales exclusivos que reducen la resistencia al aire y aumentan la estabilidad.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="#e60012" stroke-width="1.5"/><rect x="12" y="16" width="16" height="10" rx="2" stroke="white" stroke-width="2"/><path d="M16 16 V13 Q20 10 24 13 V16" stroke="white" stroke-width="2"/></svg>
+            </div>
+            <h3>Interior de competición</h3>
+            <p>Asientos Recaro con soporte lateral, volante forrado en cuero con costuras rojas y panel de instrumentos digital de 7".</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="#e60012" stroke-width="1.5"/><circle cx="20" cy="20" r="7" stroke="white" stroke-width="2"/><line x1="20" y1="8" x2="20" y2="13" stroke="white" stroke-width="2"/><line x1="20" y1="27" x2="20" y2="32" stroke="white" stroke-width="2"/><line x1="8" y1="20" x2="13" y2="20" stroke="white" stroke-width="2"/><line x1="27" y1="20" x2="32" y2="20" stroke="white" stroke-width="2"/></svg>
+            </div>
+            <h3>Suspensión sport</h3>
+            <p>Amortiguadores NISMO calibrados para mayor respuesta en curvas, con altura rebajada 15mm respecto al modelo estándar.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="#e60012" stroke-width="1.5"/><path d="M14 26 Q20 14 26 26" stroke="white" stroke-width="2" stroke-linejoin="round"/><circle cx="20" cy="22" r="2" fill="white"/></svg>
+            </div>
+            <h3>Tecnología ProPILOT</h3>
+            <p>Asistencia de manejo autónomo, control de crucero adaptativo y frenado de emergencia automático de última generación.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="#e60012" stroke-width="1.5"/><rect x="13" y="13" width="14" height="14" rx="3" stroke="white" stroke-width="2"/><line x1="17" y1="20" x2="23" y2="20" stroke="white" stroke-width="2"/><line x1="20" y1="17" x2="20" y2="23" stroke="white" stroke-width="2"/></svg>
+            </div>
+            <h3>Pantalla NissanConnect</h3>
+            <p>Sistema multimedia de 8" con Apple CarPlay, Android Auto, navegación integrada y sonido Bose de 8 parlantes.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="#e60012" stroke-width="1.5"/><path d="M15 25 L20 15 L25 25 L20 22 Z" stroke="white" stroke-width="2" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Llantas 17" exclusivas</h3>
+            <p>Rines de aleación NISMO de 17 pulgadas con acabado bicolor negro y plata, montados con neumáticos de perfil deportivo.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <main class="container site-main">
-      <section class="section-feature" id="servicios">
-        <div class="section-header">
-          <span class="section-label">Características</span>
-          <h2>Construido para quien exige potencia y estilo</h2>
-          <p>Presentamos una experiencia de manejo que combina tecnología deportiva con estética premium y máxima presencia en la calle.</p>
+    <!-- GALERÍA CON SLIDER -->
+    <section class="gallery-section" id="galeria">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-label">&#9632; Galería</span>
+          <h2>Vívelo antes de manejarlo</h2>
+          <p>Cada ángulo del Note NISMO es una obra de ingeniería y diseño.</p>
         </div>
-        <div class="feature-grid">
-          <article class="feature-card">
-            <h3>Exterior audaz</h3>
-            <p>Carrocería roja con líneas agresivas, faros Full LED y llantas de aleación de 20" que marcan la diferencia.</p>
-          </article>
-          <article class="feature-card">
-            <h3>Cabina de alto desempeño</h3>
-            <p>Interior en cuero negro y rojo, panel digital completo, asientos deportivos y conexión total a tu mundo.</p>
-          </article>
-          <article class="feature-card">
-            <h3>Seguridad 360°</h3>
-            <p>Control de estabilidad, frenado autónomo y asistencias avanzadas para una conducción segura y precisa.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="specs" id="especificaciones">
-        <div class="specs-grid">
-          <div class="specs-summary">
-            <span class="section-label">Especificaciones</span>
-            <h2>Rendimiento que convence a primera vista</h2>
-            <p>El Nissan Note Sport trae un tren motriz potente y tecnología de primera clase orientada a una conducción dinámica.</p>
+      </div>
+      <div class="slider-wrap">
+        <div class="slider" id="mainSlider">
+          <div class="slide active">
+            <img src="static/images/components/gallery-1.svg" alt="Vista lateral NISMO" />
+            <div class="slide-caption">Vista lateral — Líneas aerodinámicas NISMO</div>
           </div>
-          <div class="spec-list">
-            <div><strong>Motor</strong><span>2.0L Turbo 4 cilindros</span></div>
-            <div><strong>Potencia</strong><span>320 CV</span></div>
-            <div><strong>Par</strong><span>420 Nm</span></div>
-            <div><strong>Transmisión</strong><span>Automática de 8 velocidades</span></div>
-            <div><strong>0-100 km/h</strong><span>4.9 segundos</span></div>
-            <div><strong>Consumo</strong><span>13.5 km/l combinado</span></div>
+          <div class="slide">
+            <img src="static/images/components/gallery-2.svg" alt="Interior NISMO" />
+            <div class="slide-caption">Interior — Asientos Recaro y panel digital</div>
+          </div>
+          <div class="slide">
+            <img src="static/images/components/gallery-3.svg" alt="Frontal NISMO" />
+            <div class="slide-caption">Frontal — Parrilla V-Motion y faros Full LED</div>
+          </div>
+          <div class="slide">
+            <img src="static/images/background/hero.svg" alt="Trasera NISMO" />
+            <div class="slide-caption">Trasera — Spoiler y difusor exclusivos</div>
           </div>
         </div>
-      </section>
-
-      <section class="gallery" id="galeria">
-        <div class="section-header">
-          <span class="section-label">Galería</span>
-          <h2>Imágenes del Nissan Note Sport</h2>
-          <p>Descubre la silueta, los detalles de diseño y el acabado rojo que hace de este auto una pieza única en su categoría.</p>
+        <button class="slider-btn prev" id="sliderPrev" aria-label="Anterior">&#8592;</button>
+        <button class="slider-btn next" id="sliderNext" aria-label="Siguiente">&#8594;</button>
+        <div class="slider-dots" id="sliderDots"></div>
+      </div>
+      <!-- Thumbnails -->
+      <div class="container">
+        <div class="thumb-strip" id="thumbStrip">
+          <div class="thumb active" data-index="0"><img src="static/images/components/gallery-1.svg" alt="Thumb 1" /></div>
+          <div class="thumb" data-index="1"><img src="static/images/components/gallery-2.svg" alt="Thumb 2" /></div>
+          <div class="thumb" data-index="2"><img src="static/images/components/gallery-3.svg" alt="Thumb 3" /></div>
+          <div class="thumb" data-index="3"><img src="static/images/background/hero.svg" alt="Thumb 4" /></div>
         </div>
-        <div class="gallery-grid">
-          <img src="static/images/components/gallery-1.svg" alt="Vista lateral del auto" />
-          <img src="static/images/components/gallery-2.svg" alt="Interior del auto" />
-          <img src="static/images/components/gallery-3.svg" alt="Detalle frontal del auto" />
-        </div>
-      </section>
+      </div>
+    </section>
 
-      <section class="contact" id="contacto">
-        <div class="contact-card">
-          <span class="section-label">Reserva</span>
-          <h2>Obtén tu prueba de manejo hoy</h2>
-          <p>Deja tus datos y nuestro equipo te contactará para que vivas la experiencia del Nissan Note Sport en rojo.</p>
-          <form action="#" class="contact-form">
-            <label>
-              Nombre
-              <input type="text" placeholder="Tu nombre" />
-            </label>
+    <!-- ESPECIFICACIONES -->
+    <section class="specs-section" id="especificaciones">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-label">&#9632; Especificaciones</span>
+          <h2>Números que hablan por sí solos</h2>
+        </div>
+        <div class="specs-layout">
+          <div class="specs-highlight">
+            <div class="big-stat">
+              <span class="big-num">136</span>
+              <span class="big-unit">CV</span>
+            </div>
+            <p>Motor 1.6L turbo de inyección directa con gestión electrónica NISMO Sport Mode.</p>
+            <div class="spec-badges">
+              <span>Turbo</span>
+              <span>DOHC</span>
+              <span>16V</span>
+              <span>Direct Injection</span>
+            </div>
+          </div>
+          <div class="spec-table">
+            <div class="spec-row">
+              <span class="spec-key">Motor</span>
+              <span class="spec-val">1.6L Turbo 4 cilindros</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Potencia máx.</span>
+              <span class="spec-val">136 CV @ 5.600 rpm</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Par máximo</span>
+              <span class="spec-val">200 Nm @ 2.400 rpm</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Transmisión</span>
+              <span class="spec-val">CVT con paletas al volante</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Tracción</span>
+              <span class="spec-val">Delantera (FWD)</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">0–100 km/h</span>
+              <span class="spec-val">8.9 segundos</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Vel. máxima</span>
+              <span class="spec-val">185 km/h</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Consumo comb.</span>
+              <span class="spec-val">15.4 km/l</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Llantas</span>
+              <span class="spec-val">205/45 R17 NISMO</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Frenos</span>
+              <span class="spec-val">Discos ventilados 4 ruedas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLORES -->
+    <section class="colors-section" id="colores">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-label">&#9632; Colores disponibles</span>
+          <h2>Elige tu identidad</h2>
+        </div>
+        <div class="color-picker">
+          <div class="color-option active" data-color="Rojo NISMO" style="--c:#e60012">
+            <div class="color-swatch"></div>
+            <span>Rojo NISMO</span>
+          </div>
+          <div class="color-option" data-color="Negro Perla" style="--c:#1a1a1a">
+            <div class="color-swatch"></div>
+            <span>Negro Perla</span>
+          </div>
+          <div class="color-option" data-color="Blanco Ártico" style="--c:#f0f0f0">
+            <div class="color-swatch"></div>
+            <span>Blanco Ártico</span>
+          </div>
+          <div class="color-option" data-color="Gris Titanio" style="--c:#6b7280">
+            <div class="color-swatch"></div>
+            <span>Gris Titanio</span>
+          </div>
+        </div>
+        <p class="color-selected-label" id="colorLabel">Color seleccionado: <strong>Rojo NISMO</strong></p>
+      </div>
+    </section>
+
+    <!-- PRECIO -->
+    <section class="price-section" id="precio">
+      <div class="container">
+        <div class="price-card">
+          <div class="price-left">
+            <span class="section-label">&#9632; Precio de venta</span>
+            <h2>Una inversión que vale cada peso</h2>
+            <p>Precio directo de propietario, sin intermediarios. Incluye revisión técnica al día, documentación completa y garantía de historial limpio.</p>
+            <ul class="price-includes">
+              <li>&#10003; Revisión técnica vigente</li>
+              <li>&#10003; Permiso de circulación al día</li>
+              <li>&#10003; Historial de mantenciones</li>
+              <li>&#10003; Sin deudas ni multas</li>
+              <li>&#10003; Prueba de manejo disponible</li>
+            </ul>
+          </div>
+          <div class="price-right">
+            <div class="price-tag">
+              <span class="price-currency">$</span>
+              <span class="price-amount">12.900.000</span>
+              <span class="price-note">CLP · Precio conversable</span>
+            </div>
+            <a class="btn btn-primary btn-large" href="#contacto">Quiero este auto</a>
+            <a class="btn btn-ghost" href="https://wa.me/56912345678" target="_blank">Consultar por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact-section" id="contacto">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info">
+            <span class="section-label">&#9632; Contacto</span>
+            <h2>Hablemos del auto</h2>
+            <p>Respondo rápido. Agenda tu prueba de manejo o resuelve todas tus dudas antes de decidir.</p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.01 1.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+                <span>+56 9 1234 5678</span>
+              </div>
+              <div class="contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <span>ventas@nissannote-nismo.cl</span>
+              </div>
+              <div class="contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Santiago, Región Metropolitana</span>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <label>
+                Nombre
+                <input type="text" placeholder="Tu nombre completo" required />
+              </label>
+              <label>
+                Teléfono
+                <input type="tel" placeholder="+56 9 1234 5678" />
+              </label>
+            </div>
             <label>
               Email
-              <input type="email" placeholder="correo@ejemplo.com" />
+              <input type="email" placeholder="correo@ejemplo.com" required />
             </label>
             <label>
-              Teléfono
-              <input type="tel" placeholder="+52 1 55 1234 5678" />
+              ¿Qué quieres saber?
+              <textarea placeholder="Cuéntame tu consulta, disponibilidad para prueba de manejo, forma de pago..."></textarea>
             </label>
-            <label>
-              Mensaje
-              <textarea placeholder="¿Qué quieres saber sobre el auto?"></textarea>
-            </label>
-            <button class="btn btn-primary" type="submit">Solicitar prueba</button>
+            <button class="btn btn-primary" type="submit">Enviar mensaje</button>
           </form>
         </div>
-      </section>
-    </main>
+      </div>
+    </section>
 
+    <!-- FOOTER -->
     <footer class="site-footer">
       <div class="container footer-inner">
-        <p>&copy; 2026 Nissan Note Sport. Diseño deportivo y alta tecnología.</p>
+        <div class="footer-brand">
+          <svg class="brand-logo" viewBox="0 0 44 44" fill="none"><circle cx="22" cy="22" r="21" stroke="#e60012" stroke-width="2"/><text x="22" y="27" text-anchor="middle" fill="white" font-size="11" font-weight="900" font-family="Arial">N</text></svg>
+          <div>
+            <strong>Nissan Note NISMO</strong>
+            <p>Edición Especial 2024</p>
+          </div>
+        </div>
         <nav class="footer-nav">
           <a href="#inicio">Inicio</a>
-          <a href="#servicios">Características</a>
-          <a href="#especificaciones">Especificaciones</a>
+          <a href="#caracteristicas">Características</a>
+          <a href="#galeria">Galería</a>
+          <a href="#precio">Precio</a>
           <a href="#contacto">Contacto</a>
         </nav>
+        <p class="footer-copy">&copy; 2024 Nissan Note NISMO. Venta particular.</p>
       </div>
     </footer>
 
     <script src="static/cjs/components/navbar.js"></script>
+    <script src="static/js/pages/slider.js"></script>
     <script src="static/js/pages/form.js"></script>
   </body>
 </html>
